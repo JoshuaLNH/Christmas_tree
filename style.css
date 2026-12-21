@@ -21,6 +21,16 @@ body {
         
 }
 
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
 html {
   background: #E8F0F8;
 }
