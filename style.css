@@ -1,0 +1,129 @@
+h1 {
+    color: black;
+    font-size: 30px;
+}
+
+body {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    background-color: #12304a;
+
+    background-image: radial-gradient(circle, white 2px, transparent 3px), radial-gradient(circle, white 1px, transparent 2px);
+    background-size: 90px 90px, 50px 50px;
+    animation: snow 12s linear infinite;
+    align-items: center;
+        
+    margin: 0;
+    overflow-x: hidden;
+    align-items: stretch; 
+        
+}
+
+html {
+  background: #E8F0F8;
+}
+
+@keyframes snow {
+    to {
+        background-position: 0 90px, 25px 85px;
+    }
+}
+
+
+p { background-color: #9fdff9;
+    border-radius: 8px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    align-items: center;
+    
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 { background-color: #9fdff9;
+    border-radius: 8px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    align-items: center;
+}
+
+button { background-color: #9fdff9;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.gift:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img {
+    border-color: green;
+    background: #e5f3e9;
+}
+
+
+
+.neige p, .neige h1, .neige h2 {
+  margin-top: 0;  
+  margin-bottom: 0      
+}
+
+#tree {
+  position: relative;
+  line-height: 0;          
+}
+
+#tree img {
+  display: block;          
+}
+
+.bottom {
+   background: #E8F0F8;
+  margin: 0;
+  padding: 16px;    
+}
+
+h1, p {
+  text-align: center;
+}
+
+.bottom {
+  text-align: center;      /* centre les boutons */
+}
